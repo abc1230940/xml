@@ -1,0 +1,14 @@
+<!-- DOM represents the content of xml or html document as tree structure -->
+<!-- Document -> file Object -> tag element Model -> Layout structure -->
+
+<books>
+  <book>
+    <author>Carson</author>
+    <price format="dollar">31.95</price>
+    <pubdate>05/01/2001</pubdate>
+  </book>
+  <pubinfo>
+    <publisher>MSPress</publisher>
+    <state>WA</state>
+  </pubinfo>
+</books>

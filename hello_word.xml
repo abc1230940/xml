@@ -1,0 +1,19 @@
+<!-- eXtensible markup Language -->
+<!-- camel Case -->
+<!-- xx_yy.xml -->
+<!-- DTD / XSD structure -->
+
+<friendsList>
+  <friend>
+    <name>Alex</name>
+  </friend>
+  <friend>
+    <name>Mary</name>
+  </friend>
+  <friend>
+    <name>Rachel</name>
+  </friend>
+  <bestFriend>
+    <name>Ana</name>
+  </bestFriend>
+</friendsList>

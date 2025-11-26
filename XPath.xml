@@ -1,0 +1,28 @@
+<!-- XPath is a query language for navigationg in XML documents -->
+<!-- To find nodes in XML documents or elements in HTML web page -->
+
+<bookstore>
+  <book category="cooking">
+    <title lang="en">Everyday Italian</title>
+    <author>Giada De Laurentiis</author>
+    <year>2005</year>
+    <price>30.00</price>
+  </book>
+
+  <book category="children">
+    <title lang="en">Harry Potter</title>
+    <author>J K. Rowling</author>
+    <year>2005</year>
+    <price>29.99</price>
+  </book>
+</bookstore>
+
+<!-- Open source: XPath tools online, XPath Generator -->
+
+<!-- Absolute XPath: start from Root -->
+<!-- Root改咗名，XPath失效 -->
+<!-- bookstore/book[2]/author J K. Rowling -->
+
+<!-- Relative XPath -->
+<!-- 即使Root改咗名，XPath依然生效 -->
+<!-- //*/book[2]/author J K. Rowling -->

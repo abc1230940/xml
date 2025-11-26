@@ -1,0 +1,11 @@
+<!-- XSL = eXtensible Stylesheet Language / Styling language for XML -->
+<!-- XSLT = XSL Transformations / transform XML Documents into other format like HTML -->
+<?xml-stylesheet href="student.xsl" type="text/xsl"?>
+
+<class>
+  <student>
+    <firstname>Graham</firstname>
+    <lastname>Bell</lastname>
+    <nickname>Garry</nickname>
+  </student>
+</class>
